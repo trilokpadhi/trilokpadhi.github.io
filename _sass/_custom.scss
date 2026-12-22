@@ -515,13 +515,13 @@ a {
 
 .about-layout {
   display: grid;
-  grid-template-columns: minmax(0, 255px) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
   gap: 2rem;
   align-items: start;
 }
 
 .about-layout-right {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 255px);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
 
   .profile {
     order: 2;
@@ -1518,4 +1518,15 @@ html {
 // Selected publications
 .post .about-main ol.bibliography li {
   margin-bottom: 1.5rem;
+}
+
+// Larger portrait: a 4:5 crop of the square photo fills the wider sidebar.
+// Desktop only; the phone header keeps its small square beside the name.
+@media (min-width: 768px) {
+  .about-layout .profile img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center top;
+  }
 }
