@@ -103,3 +103,6 @@ layout: default
 {% if page.hero_rotate %}
   <script defer src="{{ '/assets/js/hero-rotate.js' | relative_url | bust_file_cache }}"></script>
 {% endif %}
+{% if page.profile.image %}
+  <script defer src="{{ '/assets/js/profile-fit.js' | relative_url | bust_file_cache }}"></script>
+{% endif %}
