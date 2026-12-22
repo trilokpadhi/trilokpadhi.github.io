@@ -5,6 +5,15 @@
 # `papers` are BibTeX keys from _bibliography/papers.bib. `image` is a file in
 # assets/img/publication_preview/. Summaries are the author's own wording.
 
+- key: self-improving
+  title: Recursive Self-Improvement
+  image: coevolving.png
+  summary: Learning from failures through preference optimization and co-evolving agents.
+  venues:
+    - label: ICLR ’27
+      url: http://yeonsungjung.github.io/projects/co-evolving-agents/
+  papers: [jung2025coevolving]
+
 - key: grounding
   title: Grounded Multimodal Reasoning
   image: kiddin.png
@@ -37,12 +46,3 @@
     - label: ICML Workshop ’26
       url: https://arxiv.org/abs/2604.19775
   papers: [padhi2026seeing, padhi2026actions]
-
-- key: self-improving
-  title: Recursive Self-Improvement
-  image: coevolving.png
-  summary: Learning from failures through preference optimization and co-evolving agents.
-  venues:
-    - label: Preprint
-      url: https://arxiv.org/abs/2511.22254
-  papers: [jung2025coevolving]
