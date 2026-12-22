@@ -59,7 +59,7 @@ latest_posts:
 
 I am a fifth-year Ph.D. candidate in Computer Science at [Georgia State University](https://www.gsu.edu/), USA, advised by [Prof. Ugur Kursuncu](https://www.ugurkursuncu.com/) in the [SWAN AI Research Group](https://www.ugurkursuncu.com/SWAN-AI/). My Ph.D. research focuses on improving the reasoning, reliability, and recursive self-improvement capabilities of LLMs and multi-agent systems through neurosymbolic methods, post-training, and test-time learning. During my Ph.D., I spent the summers of 2025 and 2026 as an Applied Scientist Intern on **Siemens' Data & AI Research team** in Seattle, working on Physical AI initiatives, more specifically the pretraining and evaluation of multimodal industrial foundation models (summer 2025) and designing an agent harness for high-quality, diverse synthetic data curation for post-training (summer 2026). In summer 2024, I interned with the **Neuro-Symbolic Computing and Intelligence group at SRI International** (formerly Stanford Research Institute), researching uncertainty quantification for multimodal LLMs through an ARPA-H-funded project.
 
-My research focuses on building **reliable multimodal AI models and agents** that learn at test time, ground their reasoning in evidence, recursively self-learn, and remain safe in unseen environments. This work has appeared at **ACL**, **AAAI ICWSM**, **IEEE BigData** and **ACM TIST**.
+My research focuses on building **reliable multimodal AI models and agents** that learn at test time, ground their reasoning in evidence, recursively self-learn, and remain safe in unseen environments. This work has appeared at **ICLR**, **ACL**, **AAAI ICWSM**, **IEEE BigData** and **ACM TIST**.
 
 {% include research_themes.liquid %}
 
