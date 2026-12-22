@@ -76,7 +76,7 @@ ninja.data = [{
           section: "News",},{id: "news-cross-modal-grounding-for-calibrated-confidence-in-vision-language-models-has-been-accepted-at-emnlp-2026-groundlm-workshop-conference-on-empirical-methods-in-natural-language-processing-see-you-in-budapest-hungary-tada",
           title: 'Cross-Modal Grounding for Calibrated Confidence in Vision Language Models has been accepted at...',
           description: "",
-          section: "News",},{id: "news-thrilled-to-share-that-co-evolving-agents-learning-from-failures-as-hard-negatives-has-been-accepted-at-iclr-2027-international-conference-on-learning-representations-huge-thanks-to-yeonsung-jung-and-all-our-co-authors-check-out-the-project-page-tada-rocket",
+          section: "News",},{id: "news-thrilled-to-share-that-co-evolving-agents-learning-from-failures-as-hard-negatives-has-been-accepted-at-iclr-2027-international-conference-on-learning-representations-thanks-to-my-amazing-collaborators-at-meta-check-out-the-project-page-tada-rocket",
           title: 'Thrilled to share that Co-Evolving Agents: Learning from Failures as Hard Negatives has...',
           description: "",
           section: "News",},{
