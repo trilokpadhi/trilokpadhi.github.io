@@ -1520,13 +1520,23 @@ html {
   margin-bottom: 1.5rem;
 }
 
-// Larger portrait: a 4:5 crop of the square photo fills the wider sidebar.
-// Desktop only; the phone header keeps its small square beside the name.
-@media (min-width: 768px) {
-  .about-layout .profile img {
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    object-position: center top;
+// Large uncropped portrait. The photo is square and shown whole (no crop, so
+// the shoulders stay in frame). On wide screens the homepage gets a wider
+// container so the sidebar can hold the photo at roughly twice its old size
+// and still leave the bio a comfortable measure; the photo then ends at about
+// the same height as the first bio paragraph.
+@media (min-width: 992px) {
+  .about-layout {
+    grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+  }
+
+  .about-layout-right {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 38%);
+  }
+}
+
+@media (min-width: 1240px) {
+  body:has(.about-layout) .container {
+    max-width: 1180px;
   }
 }
