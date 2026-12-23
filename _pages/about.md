@@ -27,7 +27,7 @@ subtitle: Ph.D. Candidate, Computer Science · <a href='https://www.gsu.edu/'>Ge
 
 profile:
   align: left
-  image: prof_pic.jpg
+  image: profile-photo.png
   image_circular: false # square portrait, as on the reference
   links: true # labelled profile links under the photo (see _includes/profile_links.liquid)
 

@@ -1540,3 +1540,12 @@ html {
     max-width: 1180px;
   }
 }
+
+// The portrait is a cut-out on a transparent background, so drop the frame:
+// a border or shadow would draw a box around empty space.
+.about-layout .profile img {
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
